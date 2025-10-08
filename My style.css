@@ -1,0 +1,41 @@
+ul {
+list-style-type: none;
+margin:0;
+padding: 0;
+}
+body {
+background-color:rgb(231, 192, 121);
+color: #333;
+}
+nav ul{
+list-style:none;
+display:flex;
+margin: top 20px;
+gap:20px;
+background:#0ff2d7;
+padding:0px;
+color:white;
+justify-content:center;
+}
+nav ul li {
+margin:20px;
+}
+nav ul li a{
+text-align:center;
+padding:20px;
+text-decoration:none;
+font-family:serif;
+font-size:16px;
+}
+ section {
+background-color :white;
+margin:20px auto;
+padding:20px ;
+max-width:800px;
+border-radius:10px;
+box-shadow:0 0 10px
+rgba(0,0,0,0.1);
+}
+h2 {
+color: #004080;
+}
